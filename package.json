@@ -17,8 +17,8 @@
   },
   "dependencies": {
     "@shikijs/rehype": "^4.6.0",
-    "@ui-sdk/core": "0.1.0-beta.19",
-    "@ui-sdk/react": "0.1.0-beta.19",
+    "@ui-sdk/core": "0.1.0-beta.23",
+    "@ui-sdk/react": "0.1.0-beta.23",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "class-variance-authority": "^0.7.1",
@@ -26,11 +26,11 @@
     "fuse.js": "^7.5.0",
     "geist": "^1.9.2",
     "katex": "^0.19.1",
-    "lucide-react": "^1.84.0",
+    "lucide-react": "^1.87.0",
     "mdast-util-gfm-footnote": "^2.1.0",
     "micromark-extension-gfm-footnote": "^2.1.0",
     "motion": "^14.14.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "ogl": "^1.0.11",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -46,7 +46,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "14.6.13",
+    "@testing-library/user-event": "14.6.14",
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
@@ -56,7 +56,7 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "velite": "^0.4.0",
-    "vite-plus": "^1.8.0"
+    "vite-plus": "^1.9.0"
   },
   "packageManager": "pnpm@12.23.0"
 }
